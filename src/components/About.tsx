@@ -23,7 +23,7 @@ export default function About() {
             <h2 className="max-w-[520px] text-[36px] font-bold leading-[44px] tracking-tight text-text">
               {lang === "en" ? "I've been developing" : "He desarrollado software"}
               <br />
-              {lang === "en" ? "software since 2010" : "desde 2010"}
+              {lang === "en" ? "software since 2021" : "desde 2021"}
             </h2>
             <p className="mt-6 max-w-[480px] text-[16px] leading-[26px] text-text-secondary">
               {p.summary}
