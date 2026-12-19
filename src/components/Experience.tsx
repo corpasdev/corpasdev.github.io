@@ -8,7 +8,7 @@ export default function Experience() {
     <section id="experience" className="bg-bg-section">
       <div className="section-block mx-auto max-w-[1200px] px-6 py-[120px]">
         <p className="text-[14px] font-bold uppercase tracking-[0.08em] text-navy">
-          <span className="text-primary">/</span> {lang === "en" ? "Experience" : "Experiencia"}
+          <span className="text-primary-text">/</span> {lang === "en" ? "Experience" : "Experiencia"}
         </p>
         <h2 className="mt-5 max-w-[620px] text-[36px] font-bold leading-[44px] tracking-tight text-text">
           {lang === "en" ? "Work experience" : "Experiencia laboral"}
@@ -18,7 +18,7 @@ export default function Experience() {
           {resume.experience.map((job, index) => (
             <motion.article
               key={`${job.company}-${job.role}`}
-              className="border border-border bg-white p-8"
+              className="border border-border bg-bg-soft p-8"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
@@ -26,7 +26,7 @@ export default function Experience() {
             >
               <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
                 <h3 className="text-[24px] font-bold leading-[28px] text-navy">{job.role}</h3>
-                <span className="text-[14px] font-semibold text-primary">{job.period}</span>
+                <span className="text-[14px] font-semibold text-primary-text">{job.period}</span>
               </div>
               <p className="mt-1 text-[16px] font-medium text-text-secondary">
                 {job.company}

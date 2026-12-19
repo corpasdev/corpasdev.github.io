@@ -1,4 +1,4 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 @import "flowbite/src/themes/default";
 @plugin "flowbite/plugin";
 @source "../../node_modules/flowbite";
@@ -14,6 +14,7 @@
   /* Brand */
   --color-primary: #0084FC;
   --color-primary-hover: #004CC8;
+  --color-primary-text: #0084FC;
   --color-navy: #102544;
 
   /* Typography */
@@ -26,7 +27,30 @@
   --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 }
 
+/* Dark theme: follows the OS/browser preference (no toggle button) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-bg: #0A1426;
+    --color-bg-soft: #102544;
+    --color-bg-section: #0E1B31;
+    --color-bg-highlight: #17315A;
+
+    --color-primary-hover: #339DFF;
+    --color-primary-text: #4DA6FF;
+
+    --color-navy: #F1F5FB;
+    --color-text: #E6EDF7;
+    --color-text-secondary: #94A3B8;
+
+    --color-border: #1E3355;
+  }
+}
+
 @layer base {
+  :root {
+    color-scheme: light dark;
+  }
   html {
     scroll-behavior: smooth;
   }

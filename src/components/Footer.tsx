@@ -26,7 +26,7 @@ export default function Footer() {
             <a
               key={item.href}
               href={item.href}
-              className="text-[16px] text-text transition-colors hover:text-primary"
+              className="text-[16px] text-text transition-colors hover:text-primary-text"
             >
               {item.label}
             </a>
@@ -39,7 +39,7 @@ export default function Footer() {
             onClick={() => setLang("en")}
             aria-pressed={lang === "en"}
             className={`text-[14px] font-semibold transition-colors ${
-              lang === "en" ? "text-primary" : "text-text-secondary hover:text-primary"
+              lang === "en" ? "text-primary-text" : "text-text-secondary hover:text-primary-text"
             }`}
           >
             EN
@@ -50,7 +50,7 @@ export default function Footer() {
             onClick={() => setLang("es")}
             aria-pressed={lang === "es"}
             className={`text-[14px] font-semibold transition-colors ${
-              lang === "es" ? "text-primary" : "text-text-secondary hover:text-primary"
+              lang === "es" ? "text-primary-text" : "text-text-secondary hover:text-primary-text"
             }`}
           >
             ES

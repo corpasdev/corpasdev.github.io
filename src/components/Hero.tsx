@@ -13,7 +13,7 @@ function SocialIcon({ name, href, icon }: { name: string; href: string; icon: st
       aria-label={name}
       target={href.startsWith("http") ? "_blank" : undefined}
       rel={href.startsWith("http") ? "noreferrer" : undefined}
-      className="text-navy transition-colors hover:text-primary"
+      className="text-navy transition-colors hover:text-primary-text"
     >
       <svg className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" d={icon} />
@@ -103,7 +103,7 @@ export default function Hero() {
               <p className="mt-3 text-[16px] leading-[26px] text-text-secondary">
                 {p.frontend}
               </p>
-              <a href="#about" className="mt-5 inline-block border-b border-navy pb-1 text-[14px] font-semibold uppercase tracking-[0.06em] text-navy transition-colors hover:text-primary">
+              <a href="#about" className="mt-5 inline-block border-b border-navy pb-1 text-[14px] font-semibold uppercase tracking-[0.06em] text-navy transition-colors hover:text-primary-text">
                 {lang === "en" ? "Learn more" : "Saber más"} <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -115,7 +115,7 @@ export default function Hero() {
               <p className="mt-3 text-[16px] leading-[26px] text-text-secondary">
                 {p.backend}
               </p>
-              <a href="#experience" className="mt-5 inline-block border-b border-navy pb-1 text-[14px] font-semibold uppercase tracking-[0.06em] text-navy transition-colors hover:text-primary">
+              <a href="#experience" className="mt-5 inline-block border-b border-navy pb-1 text-[14px] font-semibold uppercase tracking-[0.06em] text-navy transition-colors hover:text-primary-text">
                 {lang === "en" ? "Browse work" : "Ver trabajos"} <span aria-hidden="true">→</span>
               </a>
             </div>

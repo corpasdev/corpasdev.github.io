@@ -27,7 +27,7 @@ export default function Navbar() {
         onClick={() => setLang("en")}
         aria-pressed={lang === "en"}
         className={`text-[14px] font-semibold transition-colors ${
-          lang === "en" ? "text-primary" : "text-text-secondary hover:text-primary"
+          lang === "en" ? "text-primary-text" : "text-text-secondary hover:text-primary-text"
         }`}
       >
         EN
@@ -38,7 +38,7 @@ export default function Navbar() {
         onClick={() => setLang("es")}
         aria-pressed={lang === "es"}
         className={`text-[14px] font-semibold transition-colors ${
-          lang === "es" ? "text-primary" : "text-text-secondary hover:text-primary"
+          lang === "es" ? "text-primary-text" : "text-text-secondary hover:text-primary-text"
         }`}
       >
         ES
@@ -53,10 +53,10 @@ export default function Navbar() {
           <a href="#" className="flex items-center gap-2">
             <span className="text-[24px] font-bold leading-none text-primary">&lt;/&gt;</span>
             {/* Mobile: only "Brandon Corpas". Desktop: full name. */}
-            <span className="whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy sm:text-[24px] lg:hidden">
+            <span className="whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy lg:hidden">
               Brandon Corpas
             </span>
-            <span className="hidden whitespace-nowrap text-[24px] font-semibold tracking-tight text-navy lg:inline">
+            <span className="hidden whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy lg:inline">
               {resume.name}
             </span>
           </a>
@@ -67,7 +67,7 @@ export default function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
-                className="px-1 py-2 text-[16px] text-text transition-colors hover:text-primary"
+                className="px-1 py-2 text-[16px] text-text transition-colors hover:text-primary-text"
               >
                 {item.label}
               </a>
@@ -98,7 +98,7 @@ export default function Navbar() {
           <div className="flex h-20 shrink-0 items-center justify-between border-b border-border px-6">
             <span className="flex items-center gap-2">
               <span className="text-[24px] font-bold leading-none text-primary">&lt;/&gt;</span>
-              <span className="whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy sm:text-[24px]">
+              <span className="whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy">
                 Brandon Corpas
               </span>
             </span>
@@ -106,7 +106,7 @@ export default function Navbar() {
               type="button"
               onClick={() => setMenuOpen(false)}
               aria-label="Cerrar menú"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border text-navy transition-colors hover:border-primary hover:text-primary"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border text-navy transition-colors hover:border-primary hover:text-primary-text"
             >
               <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M6 6l12 12M18 6 6 18" />

@@ -8,7 +8,7 @@ export default function Education() {
     <section id="education" className="bg-bg">
       <div className="section-block mx-auto max-w-[1200px] px-6 py-[120px]">
         <p className="text-[14px] font-bold uppercase tracking-[0.08em] text-navy">
-          <span className="text-primary">/</span> {lang === "en" ? "Education" : "Educación"}
+          <span className="text-primary-text">/</span> {lang === "en" ? "Education" : "Educación"}
         </p>
         <h2 className="mt-5 text-[36px] font-bold leading-[44px] tracking-tight text-text">
           {lang === "en" ? "Education & certifications" : "Educación y certificaciones"}
@@ -16,7 +16,7 @@ export default function Education() {
 
         <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
           <div>
-            <h3 className="mb-6 text-[14px] font-bold uppercase tracking-[0.08em] text-primary">
+            <h3 className="mb-6 text-[14px] font-bold uppercase tracking-[0.08em] text-primary-text">
               {lang === "en" ? "Education" : "Educación"}
             </h3>
             <div className="space-y-6">
@@ -31,7 +31,7 @@ export default function Education() {
                 >
                   <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
                     <h4 className="text-[20px] font-bold leading-[24px] text-navy">{item.title[lang]}</h4>
-                    <span className="text-[14px] font-semibold text-primary">{item.period}</span>
+                    <span className="text-[14px] font-semibold text-primary-text">{item.period}</span>
                   </div>
                   <p className="mt-1 text-[14px] text-text-secondary">{item.place}</p>
                   {item.extra ? (
@@ -43,7 +43,7 @@ export default function Education() {
           </div>
 
           <div>
-            <h3 className="mb-6 text-[14px] font-bold uppercase tracking-[0.08em] text-primary">
+            <h3 className="mb-6 text-[14px] font-bold uppercase tracking-[0.08em] text-primary-text">
               {lang === "en" ? "Certifications" : "Certificaciones"}
             </h3>
             <div className="space-y-6">
@@ -61,9 +61,6 @@ export default function Education() {
                   <p className="mt-2 text-[16px] leading-[26px] text-text-secondary">{cert.detail[lang]}</p>
                 </motion.article>
               ))}
-              <p className="text-[16px] leading-[26px] text-text-secondary">
-                {lang === "en" ? "Recommended by" : "Recomendado por"}: Dr. Amauris Gómez · Tel: 321 447 4324
-              </p>
             </div>
           </div>
         </div>

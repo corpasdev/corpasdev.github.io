@@ -99,6 +99,16 @@ export const resume = {
   ],
   skills: [
     {
+      title: { es: "Idiomas", en: "Languages" },
+      items: ["Inglés B2+", "Español nativo"],
+      icon: "M4 5h16M4 12h16M4 19h10",
+    },
+    {
+      title: { es: "Bases de datos", en: "Databases" },
+      items: ["PostgreSQL", "MySQL", "Supabase", "Modelado relacional", "Respaldo", "Consultas y mantenimiento"],
+      icon: "M4 6c0 2 3.6 3 8 3s8-1 8-3-3.6-3-8-3-8 1-8 3zM4 6v12c0 2 3.6 3 8 3s8-1 8-3V6",
+    },
+    {
       title: { es: "Frontend", en: "Frontend" },
       items: ["React", "Vue", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "WordPress", "Elementor"],
       icon: "M8 16l-4-4 4-4M16 8l4 4-4 4M13 6l-2 12",
@@ -109,11 +119,6 @@ export const resume = {
       icon: "M4 7h16v3H4zM4 14h16v3H4zM8 10v4M16 10v4",
     },
     {
-      title: { es: "Bases de datos", en: "Databases" },
-      items: ["PostgreSQL", "MySQL", "Supabase", "Modelado relacional", "Respaldo", "Consultas y mantenimiento"],
-      icon: "M4 6c0 2 3.6 3 8 3s8-1 8-3-3.6-3-8-3-8 1-8 3zM4 6v12c0 2 3.6 3 8 3s8-1 8-3V6",
-    },
-    {
       title: { es: "Datos", en: "Data" },
       items: ["Python", "ETL", "Web scraping", "Power BI", "Excel"],
       icon: "M4 19V5M4 19h16M8 15l4-5 4 3 4-7",
@@ -122,11 +127,6 @@ export const resume = {
       title: { es: "Despliegue y herramientas", en: "Deployment & tools" },
       items: ["Git", "Vercel", "Cloudflare Pages", "MCP", "Monitoreo de incidentes", "Documentación"],
       icon: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20",
-    },
-    {
-      title: { es: "Idiomas", en: "Languages" },
-      items: ["Español nativo", "Inglés B2+"],
-      icon: "M4 5h16M4 12h16M4 19h10",
     },
   ],
   education: [

@@ -9,7 +9,7 @@ export default function About() {
     <section id="about" className="bg-bg">
       <div className="section-block mx-auto max-w-[1200px] px-6 py-[120px]">
         <p className="text-[14px] font-bold uppercase tracking-[0.08em] text-navy">
-          <span className="text-primary">/</span> {lang === "en" ? "About me" : "Sobre mí"}
+          <span className="text-primary-text">/</span> {lang === "en" ? "About me" : "Sobre mí"}
         </p>
 
         <div className="mt-6 grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-8">
@@ -29,17 +29,17 @@ export default function About() {
               {p.summary}
             </p>
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-text-secondary">
-              <a href={contactHref.email} className="text-navy underline decoration-primary underline-offset-4 hover:text-primary">
+              <a href={contactHref.email} className="text-navy underline decoration-primary underline-offset-4 hover:text-primary-text">
                 {resume.contact.email}
               </a>
-              <a href={contactHref.phone} className="text-navy underline decoration-primary underline-offset-4 hover:text-primary">
+              <a href={contactHref.phone} className="text-navy underline decoration-primary underline-offset-4 hover:text-primary-text">
                 {resume.contact.phone}
               </a>
               <span>{resume.contact.location}</span>
             </div>
             <a
               href="#experience"
-              className="mt-8 inline-flex items-center gap-2 border-b border-primary pb-1 text-[16px] font-semibold text-navy transition-colors hover:text-primary"
+              className="mt-8 inline-flex items-center gap-2 border-b border-primary pb-1 text-[16px] font-semibold text-navy transition-colors hover:text-primary-text"
             >
               {lang === "en" ? "More about my experience" : "Más sobre mi experiencia"} <span aria-hidden="true">→</span>
             </a>
@@ -54,7 +54,7 @@ export default function About() {
           >
             <div className="stats-row flex items-start gap-12">
               <div className="flex items-start gap-3">
-                <span className="stats-number text-[52px] font-bold leading-none text-primary">3+</span>
+                <span className="stats-number text-[52px] font-bold leading-none text-primary-text">3+</span>
                 <span className="pt-1 text-[14px] font-bold leading-[18px] text-navy">
                   {lang === "en" ? "Years of" : "Más de 3 años de"}
                   <br />
@@ -62,7 +62,7 @@ export default function About() {
                 </span>
               </div>
               <div className="flex items-start gap-3">
-                <span className="stats-number text-[52px] font-bold leading-none text-primary">7</span>
+                <span className="stats-number text-[52px] font-bold leading-none text-primary-text">7</span>
                 <span className="pt-1 text-[14px] font-bold leading-[18px] text-navy">
                   {lang === "en" ? "Successful" : "Proyectos"}
                   <br />
