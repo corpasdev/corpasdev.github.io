@@ -52,11 +52,7 @@ export default function Navbar() {
         <nav className="mx-auto grid h-20 max-w-[1200px] grid-cols-[1fr_auto] items-center px-6 lg:grid-cols-[1fr_auto_1fr]">
           <a href="#" className="flex items-center gap-2">
             <span className="text-[24px] font-bold leading-none text-primary">&lt;/&gt;</span>
-            {/* Mobile: only "Brandon Corpas". Desktop: full name. */}
-            <span className="whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy lg:hidden">
-              Brandon Corpas
-            </span>
-            <span className="hidden whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy lg:inline">
+            <span className="whitespace-nowrap text-[18px] font-semibold tracking-tight text-navy sm:text-[20px]">
               {resume.name}
             </span>
           </a>
@@ -99,14 +95,14 @@ export default function Navbar() {
             <span className="flex items-center gap-2">
               <span className="text-[24px] font-bold leading-none text-primary">&lt;/&gt;</span>
               <span className="whitespace-nowrap text-[20px] font-semibold tracking-tight text-navy">
-                Brandon Corpas
+                {resume.name}
               </span>
             </span>
             <button
               type="button"
               onClick={() => setMenuOpen(false)}
               aria-label="Cerrar menú"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border text-navy transition-colors hover:border-primary hover:text-primary-text"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border text-navy transition-colors hover:border-primary hover:text-primary"
             >
               <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M6 6l12 12M18 6 6 18" />
