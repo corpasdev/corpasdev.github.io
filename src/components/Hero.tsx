@@ -115,8 +115,12 @@ export default function Hero() {
               <p className="mt-3 text-[16px] leading-[26px] text-text-secondary">
                 {p.backend}
               </p>
-              <a href="#experience" className="mt-5 inline-block border-b border-navy pb-1 text-[14px] font-semibold uppercase tracking-[0.06em] text-navy transition-colors hover:text-primary-text">
-                {lang === "en" ? "Browse work" : "Ver trabajos"} <span aria-hidden="true">→</span>
+              <a
+                href="/Brandon-Corpas-Gomez-CV.pdf"
+                download
+                className="mt-5 inline-block border-b border-navy pb-1 text-[14px] font-semibold uppercase tracking-[0.06em] text-navy transition-colors hover:text-primary-text"
+              >
+                {lang === "en" ? "Download CV" : "Descargar CV"} <span aria-hidden="true">↓</span>
               </a>
             </div>
 
