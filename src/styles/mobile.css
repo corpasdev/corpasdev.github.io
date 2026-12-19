@@ -1,0 +1,70 @@
+/*
+ * mobile.css — Reglas de adaptación a mobile del portafolio
+ * ---------------------------------------------------------------
+ * HERRAMIENTA ELEGIDA: Tailwind CSS v4 (la misma con la que se maquetó
+ * toda la página). No Flowbite (es solo biblioteca de componentes) ni
+ * CSS puro suelto (crearía un segundo sistema compitiendo con Tailwind).
+ *
+ * CÓMO FUNCIONA:
+ * - Tailwind es mobile-first: las clases sin prefijo aplican a mobile y
+ *   los prefijos md:/lg: escalan hacia pantallas más grandes.
+ * - Este archivo se importa DESPUÉS de "tailwindcss" en global.css y
+ *   usa @layer utilities, así sus reglas se emiten al final de esa capa
+ *   y pueden sobreescribir utilidades sin necesidad de !important.
+ * - Los tokens de color/tipografía vienen de @theme en global.css
+ *   (var(--color-primary), var(--font-sans), etc.).
+ *
+ * PARA AGREGAR UNA REGLA NUEVA:
+ * 1) Pon una clase semántica corta en el componente (ej. .mi-bloque).
+ * 2) Escríbela aquí dentro del @media que corresponda.
+ * ---------------------------------------------------------------
+ */
+
+@layer utilities {
+  /* ============ Mobile: < 768 px ============ */
+  @media (max-width: 767px) {
+    .hero-title {
+      font-size: 2rem; /* 32px */
+      line-height: 1.15;
+    }
+
+    .hero-media {
+      height: 460px;
+    }
+
+    .hero-media img {
+      object-position: center bottom;
+    }
+
+    .section-block {
+      padding-block: 4rem; /* 64px en vez de 120px */
+    }
+
+    .section-block h2 {
+      font-size: 1.75rem; /* 28px en vez de 36px */
+      line-height: 2.125rem;
+    }
+
+    .stats-row {
+      gap: 1.5rem; /* 24px en vez de 48px */
+    }
+
+    .stats-number {
+      font-size: 2.75rem; /* 44px en vez de 52px */
+    }
+  }
+
+  /* ============ Tablet: 768 px - 1023 px ============ */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .hero-title {
+      font-size: 2.75rem; /* 44px */
+      line-height: 1.1;
+    }
+
+    .section-block {
+      padding-block: 5.5rem; /* 88px */
+    }
+  }
+
+  /* ============ Aquí puedes seguir agregando reglas ============ */
+}

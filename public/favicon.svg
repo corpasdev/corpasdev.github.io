@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .mark { fill: none; stroke: #0084FC; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#102544"/>
+  <g class="mark">
+    <polyline points="22,22 12,32 22,42" />
+    <line x1="36" y1="20" x2="28" y2="44" />
+    <polyline points="42,22 52,32 42,42" />
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+﻿@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../../node_modules/flowbite";
+@import "./mobile.css";
+
+@theme {
+  /* Backgrounds */
+  --color-bg: #FFFFFF;
+  --color-bg-soft: #F3F7FC;
+  --color-bg-section: #F8FAFD;
+  --color-bg-highlight: #E8F1FC;
+
+  /* Brand */
+  --color-primary: #0084FC;
+  --color-primary-hover: #004CC8;
+  --color-navy: #102544;
+
+  /* Typography */
+  --color-text: #102544;
+  --color-text-secondary: #64748B;
+
+  /* Borders */
+  --color-border: #E2EAF4;
+
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    color: var(--color-text);
+  }
+}
