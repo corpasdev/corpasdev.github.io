@@ -2,9 +2,14 @@
   <defs>
     <style>
       .mark { fill: none; stroke: #0084FC; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; }
+      .bg { fill: #F3F7FC; }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #102544; }
+        .mark { stroke: #4DA6FF; }
+      }
     </style>
   </defs>
-  <rect width="64" height="64" rx="16" fill="#102544"/>
+  <rect class="bg" width="64" height="64" rx="16"/>
   <g class="mark">
     <polyline points="22,22 12,32 22,42" />
     <line x1="36" y1="20" x2="28" y2="44" />
