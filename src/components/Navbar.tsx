@@ -71,7 +71,7 @@ export default function Navbar() {
           </div>
 
           {/* Language selector on the right (full screen) */}
-          <div className="hidden justify-end border-l border-border pl-6 lg:flex">{languageSelector}</div>
+          <div className="hidden justify-end lg:flex">{languageSelector}</div>
 
           {/* Hamburger button (mobile / tablet) */}
           <button
